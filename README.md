@@ -19,10 +19,10 @@
 class Anthony:
     location   = "San José, Costa Rica 🇨🇷"
     education  = "B.S. Computer Science @ Universidad Hispanoamericana (2027)"
-    experience = ["ServiceNow", "Infosys", "Foundever"]
+    experience = ["Accenture", "ServiceNow", "Infosys", "Foundever"]
     focus      = ["Python", "Machine Learning", "Computer Vision", "Data Engineering"]
     languages  = {"Spanish": "Native", "English": "Professional"}
-    status     = "Open to new opportunities 🚀"
+    status     = "Working at Accenture as a SRE!"
 ```
 
 - 🤟 Building **[LETW](https://github.com/Tonysk8cr/LETW)**, an open-source AI that translates **LESCO** (Costa Rican Sign Language) into text
@@ -111,6 +111,7 @@ class Anthony:
 
 | Role | Company | Period |
 |---|---|---|
+| SRE | **Accenture** | Nov 2025 – Today |
 | Technical Support Engineer | **ServiceNow** | Sep 2025 – Sep 2026 |
 | Sr. Technical Process Executive | **Infosys** | Apr 2024 – Sep 2025 |
 | Technical Support / SME | **Foundever** | Jan 2023 – Mar 2024 |
