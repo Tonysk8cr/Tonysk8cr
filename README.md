@@ -37,7 +37,7 @@ class Anthony:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Tonysk8cr/LETW">🤟 LETW</a></h3>
+      <h3><a href="https://github.com/Tonysk8cr/LETW">🤟 LEALE</a></h3>
       Open-source translator from <b>LESCO</b> (Costa Rican Sign Language) to text using computer vision and LSTM models.
       <br/><br/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
