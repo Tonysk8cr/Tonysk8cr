@@ -37,7 +37,7 @@ class Anthony:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Tonysk8cr/LETW">🤟 LEALE</a></h3>
+      <h3><a href="https://github.com/Tonysk8cr/LETW">LEALE</a></h3>
       Open-source translator from <b>LESCO</b> (Costa Rican Sign Language) to text using computer vision and LSTM models.
       <br/><br/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
@@ -45,10 +45,9 @@ class Anthony:
       <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
       <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white" />
       <br/>
-      🎥 <a href="https://youtu.be/BP-zg0obO7w">Video tutorial</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Tonysk8cr/SteamGamesData">🎮 SteamGamesData</a></h3>
+      <h3><a href="https://github.com/Tonysk8cr/SteamGamesData">SteamGamesData</a></h3>
       ETL pipeline that cleans, validates and loads a Steam games dataset into PostgreSQL for analysis and dashboards.
       <br/><br/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
@@ -58,14 +57,14 @@ class Anthony:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Tonysk8cr/ProyectoImplementacionManzanilloUH">🐾 Veterinary Services Platform</a></h3>
+      <h3><a href="https://github.com/Tonysk8cr/ProyectoImplementacionManzanilloUH">Veterinary Services Platform</a></h3>
       Team project (9 devs): a centralized digital clinical record so pet medical history follows them across vet clinics.
       <br/><br/>
       <img src="https://img.shields.io/badge/Team_Project-555?style=flat-square&logo=github&logoColor=white" />
       <img src="https://img.shields.io/badge/Software_Engineering-1f6feb?style=flat-square" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Tonysk8cr/Portfolio">🌐 Portfolio</a></h3>
+      <h3><a href="https://github.com/Tonysk8cr/Portfolio">Portfolio</a></h3>
       My personal portfolio website, deployed with GitHub Pages.
       <br/><br/>
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
