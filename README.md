@@ -25,7 +25,7 @@ class Anthony:
     status     = "Working at Accenture as a SRE!"
 ```
 
-- 🤟 Building **[LETW](https://github.com/Tonysk8cr/LETW)**, an open-source AI that translates **LESCO** (Costa Rican Sign Language) into text
+- 🤟 Building **[LEALE](https://github.com/Tonysk8cr/LEALE)**, an open-source AI that translates **LESCO** (Costa Rican Sign Language) into text
 - 🔧 Background in backend systems, data pipelines, production support and root cause analysis
 - 🌱 Passionate about AI, open source and software that helps people
 - 💬 Ask me about Python, ML, ServiceNow or debugging weird production issues
